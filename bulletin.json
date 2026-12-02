@@ -2,16 +2,16 @@
 {
   "ward": "Caldwell 2nd Ward",
   "meeting": "Sacrament Meeting",
-  "date": "November 29, 2026",
+  "date": "December 6, 2026",
   "presiding": "Bishop Paul Craft",
-  "conducting": "Second Counselor Tyler Anderson",
+  "conducting": "First Counselor Tim Mavy",
   "chorister": "Teresa Dougal",
   "organist": "Izaak Scott",
   "program": [
     {
       "label": "Opening Hymn",
-      "detail": "With Wondering Awe — p. 210",
-      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/with-wondering-awe?lang=eng"
+      "detail": "Oh, Come, All Ye Faithful — p. 202",
+      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/oh-come-all-ye-faithful?lang=eng"
     },
     {
       "label": "Invocation",
@@ -19,34 +19,21 @@
     },
     {
       "label": "Sacrament Hymn",
-      "detail": "Behold the Great Redeemer Die — p. 191",
-      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/behold-the-great-redeemer-die?lang=eng"
+      "detail": "Tis Sweet to Sing the Matchless Love — p. 177",
+      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/tis-sweet-to-sing-the-matchless-love-177?lang=eng"
     },
     {
       "label": "Administration of the Sacrament",
       "detail": ""
     },
     {
-      "label": "Speaker",
-      "detail": "Taysom Stoddard"
-    },
-    {
-      "label": "Speaker",
-      "detail": "Lydia Anderson"
-    },
-    {
-      "label": "Intermediate Hymn",
-      "detail": "Come, Lord Jesus — #1018",
-      "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/come-lord-jesus?lang=eng"
-    },
-    {
-      "label": "Speaker",
-      "detail": "Connie McMullin"
+      "label": "Bearing of Testimonies",
+      "detail": ""
     },
     {
       "label": "Closing Hymn",
-      "detail": "Angels We Have Heard on High — p. 203",
-      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/angels-we-have-heard-on-high?lang=eng"
+      "detail": "O Little Town of Bethlehem — p. 208",
+      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/o-little-town-of-bethlehem?lang=eng"
     },
     {
       "label": "Benediction",
@@ -55,15 +42,15 @@
   ],
   "announcements": [
     {
-      "date": "Thursday, December 3",
-      "title": "Relief Society Activity",
-      "description": "Sisters, come join us at 7:00 PM for a 'Comfy and Cozy Christmas' themed activity. We look forward to being together.",
-      "url": ""
+      "date": "November 30–December 6",
+      "title": "Come, Follow Me",
+      "description": "“He Delighteth in Mercy” — Micah; Nahum; Habakkuk; Zephaniah.",
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49?lang=eng"
     },
     {
-      "date": "Saturday, December 5",
-      "title": "Light the World Giving Machines",
-      "description": "Our stake has the opportunity to support the Light the World Giving Machines at Indian Creek.",
+      "date": "December 5–14",
+      "title": "Light the World Giving Machine",
+      "description": "Our stake has the opportunity to support the Light the World Giving Machine at Indian Creek.",
       "url": ""
     },
     {
