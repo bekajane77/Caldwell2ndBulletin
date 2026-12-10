@@ -2,7 +2,7 @@
 {
   "ward": "Caldwell 2nd Ward",
   "meeting": "Sacrament Meeting",
-  "date": "December 6, 2026",
+  "date": "December 13, 2026",
   "presiding": "Bishop Paul Craft",
   "conducting": "First Counselor Tim Mavy",
   "chorister": "Teresa Dougal",
@@ -10,8 +10,8 @@
   "program": [
     {
       "label": "Opening Hymn",
-      "detail": "Oh, Come, All Ye Faithful — p. 202",
-      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/oh-come-all-ye-faithful?lang=eng"
+      "detail": "Away in a Manger — p. 206",
+      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/away-in-a-manger?lang=eng"
     },
     {
       "label": "Invocation",
@@ -19,21 +19,34 @@
     },
     {
       "label": "Sacrament Hymn",
-      "detail": "Tis Sweet to Sing the Matchless Love — p. 177",
-      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/tis-sweet-to-sing-the-matchless-love-177?lang=eng"
+      "detail": "God Loved Us, So He Sent His Son — p. 187",
+      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/god-loved-us-so-he-sent-his-son?lang=eng"
     },
     {
       "label": "Administration of the Sacrament",
       "detail": ""
     },
     {
-      "label": "Bearing of Testimonies",
-      "detail": ""
+      "label": "Youth Speaker",
+      "detail": "Berkley Frost"
+    },
+    {
+      "label": "Speaker",
+      "detail": "Tiera Frost"
+    },
+    {
+      "label": "Intermediate Hymn",
+      "detail": "O Come, O Come, Emmanuel — #1211",
+      "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/o-come-o-come-emmanuel?lang=eng"
+    },
+    {
+      "label": "Speaker",
+      "detail": "Richard Taylor"
     },
     {
       "label": "Closing Hymn",
-      "detail": "O Little Town of Bethlehem — p. 208",
-      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/o-little-town-of-bethlehem?lang=eng"
+      "detail": "What Child Is This? — #1203",
+      "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/what-child-is-this?lang=eng"
     },
     {
       "label": "Benediction",
@@ -42,27 +55,15 @@
   ],
   "announcements": [
     {
-      "date": "November 30–December 6",
+      "date": "December 7–13",
       "title": "Come, Follow Me",
-      "description": "“He Delighteth in Mercy” — Micah; Nahum; Habakkuk; Zephaniah.",
-      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49?lang=eng"
+      "description": "“Holiness unto the Lord” — Haggai 1–2; Zechariah 1–4; 7–14.",
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/50?lang=eng"
     },
     {
       "date": "December 5–14",
       "title": "Light the World Giving Machine",
       "description": "Our stake has the opportunity to support the Light the World Giving Machine at Indian Creek.",
-      "url": ""
-    },
-    {
-      "date": "Sunday, December 6",
-      "title": "First Presidency Christmas Devotional",
-      "description": "The First Presidency Christmas Devotional will be held at 6:00 PM.",
-      "url": ""
-    },
-    {
-      "date": "Friday, December 11",
-      "title": "Ward Christmas Party",
-      "description": "Join us at the church at 6:00 PM for dinner and a special Christmas program.",
       "url": ""
     }
   ]
