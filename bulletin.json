@@ -2,7 +2,7 @@
 {
   "ward": "Caldwell 2nd Ward",
   "meeting": "Sacrament Meeting",
-  "date": "December 13, 2026",
+  "date": "December 20, 2026",
   "presiding": "Bishop Paul Craft",
   "conducting": "First Counselor Tim Mavy",
   "chorister": "Teresa Dougal",
@@ -10,61 +10,84 @@
   "program": [
     {
       "label": "Opening Hymn",
-      "detail": "Away in a Manger — p. 206",
-      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/away-in-a-manger?lang=eng"
+      "detail": "Go Tell It on the Mountain — #1208",
+      "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/go-tell-it-on-the-mountain?lang=eng"
     },
     {
       "label": "Invocation",
-      "detail": "By invitation"
+      "detail": "Sister Maria Horsewood"
     },
     {
       "label": "Sacrament Hymn",
-      "detail": "God Loved Us, So He Sent His Son — p. 187",
-      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/god-loved-us-so-he-sent-his-son?lang=eng"
+      "detail": "How Great the Wisdom and the Love — p. 195",
+      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/how-great-the-wisdom-and-the-love?lang=eng"
     },
     {
       "label": "Administration of the Sacrament",
       "detail": ""
     },
     {
-      "label": "Youth Speaker",
-      "detail": "Berkley Frost"
+      "label": "Speaker",
+      "detail": "Paytin Ashliman"
+    },
+    {
+      "label": "Primary Choir",
+      "detail": "“Gloria” — Sister Anderson"
+    },
+    {
+      "label": "Primary Choir",
+      "detail": "“Jesus Once Was a Little Child” — Sister Anderson"
+    },
+    {
+      "label": "Youth Choir",
+      "detail": "“O Holy Night” — Sister Stoddard"
+    },
+    {
+      "label": "Special Musical Number",
+      "detail": "“Still, Still, Still” — String Ensemble: Brother Taylor, the Ashlimans, Harmon, Gabby Mavy, Lydia Anderson, and Emma Anderson"
+    },
+    {
+      "label": "Congregational Hymn",
+      "detail": "Silent Night — p. 204 — Sister Harmon",
+      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/silent-night?lang=eng"
     },
     {
       "label": "Speaker",
-      "detail": "Tiera Frost"
+      "detail": "Noah Mavy"
     },
     {
-      "label": "Intermediate Hymn",
-      "detail": "O Come, O Come, Emmanuel — #1211",
-      "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/o-come-o-come-emmanuel?lang=eng"
+      "label": "Special Musical Number",
+      "detail": "“Away in a Manger” — Young Women, Sister Stoddard"
     },
     {
-      "label": "Speaker",
-      "detail": "Richard Taylor"
+      "label": "Special Musical Number",
+      "detail": "“The First Noel” — Sister Stoddard"
+    },
+    {
+      "label": "Congregational Hymn",
+      "detail": "Angels We Have Heard on High — p. 203 — Sister Harmon",
+      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/angels-we-have-heard-on-high?lang=eng"
+    },
+    {
+      "label": "Closing Remarks",
+      "detail": "Bishop Craft"
     },
     {
       "label": "Closing Hymn",
-      "detail": "What Child Is This? — #1203",
-      "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/what-child-is-this?lang=eng"
+      "detail": "Joy to the World — p. 201",
+      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/joy-to-the-world?lang=eng"
     },
     {
       "label": "Benediction",
-      "detail": "By invitation"
+      "detail": "Brother Ryan Olsen"
     }
   ],
   "announcements": [
     {
-      "date": "December 7–13",
+      "date": "December 14–20",
       "title": "Come, Follow Me",
-      "description": "“Holiness unto the Lord” — Haggai 1–2; Zechariah 1–4; 7–14.",
-      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/50?lang=eng"
-    },
-    {
-      "date": "December 5–14",
-      "title": "Light the World Giving Machine",
-      "description": "Our stake has the opportunity to support the Light the World Giving Machine at Indian Creek.",
-      "url": ""
+      "description": "“I Have Loved You, Saith the Lord” — Malachi.",
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/51?lang=eng"
     }
   ]
 }
