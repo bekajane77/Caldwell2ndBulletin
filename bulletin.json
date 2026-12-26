@@ -2,25 +2,25 @@
 {
   "ward": "Caldwell 2nd Ward",
   "meeting": "Sacrament Meeting",
-  "date": "December 20, 2026",
+  "date": "December 27, 2026",
   "presiding": "Bishop Paul Craft",
   "conducting": "First Counselor Tim Mavy",
-  "chorister": "Teresa Dougal",
-  "organist": "Izaak Scott",
+  "chorister": "Arlene Holden",
+  "organist": "Lydia Harmon",
   "program": [
     {
       "label": "Opening Hymn",
-      "detail": "Go Tell It on the Mountain — #1208",
-      "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/go-tell-it-on-the-mountain?lang=eng"
+      "detail": "I Heard the Bells on Christmas Day — p. 214",
+      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/i-heard-the-bells-on-christmas-day?lang=eng"
     },
     {
       "label": "Invocation",
-      "detail": "Sister Maria Horsewood"
+      "detail": "By invitation"
     },
     {
       "label": "Sacrament Hymn",
-      "detail": "How Great the Wisdom and the Love — p. 195",
-      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/how-great-the-wisdom-and-the-love?lang=eng"
+      "detail": "In Humility, Our Savior — p. 172",
+      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/in-humility-our-savior?lang=eng"
     },
     {
       "label": "Administration of the Sacrament",
@@ -28,66 +28,45 @@
     },
     {
       "label": "Speaker",
-      "detail": "Paytin Ashliman"
+      "detail": "Bryce Cheshire"
     },
     {
-      "label": "Primary Choir",
-      "detail": "“Gloria” — Sister McMullin"
-    },
-    {
-      "label": "Primary Choir",
-      "detail": "“Jesus Once Was a Little Child” — Sister McMullin"
-    },
-    {
-      "label": "Youth Choir",
-      "detail": "“O Holy Night” — Sister Stoddard"
-    },
-    {
-      "label": "Special Musical Number",
-      "detail": "“Still, Still, Still” — String Ensemble: Brother Taylor, the Ashlimans, Sister Harmon, Gabby Mavy, Lydia Anderson, and Emma Anderson"
-    },
-    {
-      "label": "Congregational Hymn",
-      "detail": "Silent Night — p. 204 — Sister Harmon",
-      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/silent-night?lang=eng"
+      "label": "Intermediate Hymn",
+      "detail": "Hark! The Herald Angels Sing — p. 209",
+      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/hark-the-herald-angels-sing?lang=eng"
     },
     {
       "label": "Speaker",
-      "detail": "Noah Mavy"
-    },
-    {
-      "label": "Special Musical Number",
-      "detail": "“Away in a Manger” — Young Women, Sister Stoddard"
-    },
-    {
-      "label": "Special Musical Number",
-      "detail": "“The First Noel” — Sister Stoddard"
-    },
-    {
-      "label": "Congregational Hymn",
-      "detail": "Angels We Have Heard on High — p. 203 — Sister Harmon",
-      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/angels-we-have-heard-on-high?lang=eng"
-    },
-    {
-      "label": "Closing Remarks",
-      "detail": "Bishop Craft"
+      "detail": "Tim Mavy"
     },
     {
       "label": "Closing Hymn",
-      "detail": "Joy to the World — p. 201",
-      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/joy-to-the-world?lang=eng"
+      "detail": "Ring Out, Wild Bells — p. 215",
+      "url": "https://www.churchofjesuschrist.org/study/manual/hymns/ring-out-wild-bells?lang=eng"
     },
     {
       "label": "Benediction",
-      "detail": "Brother Ryan Olsen"
+      "detail": "By invitation"
     }
   ],
   "announcements": [
     {
-      "date": "December 14–20",
+      "date": "December 21–27",
       "title": "Come, Follow Me",
-      "description": "“I Have Loved You, Saith the Lord” — Malachi.",
-      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/51?lang=eng"
+      "description": "Christmas: “We Have Waited for Him, and He Will Save Us.”",
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/52?lang=eng"
+    },
+    {
+      "date": "Sunday, December 27",
+      "title": "Youth Planning Fireside",
+      "description": "All youth are invited to attend a planning fireside at 7:00 PM in the Primary room at the church. Casual dress.",
+      "url": ""
+    },
+    {
+      "date": "Beginning Sunday, January 3",
+      "title": "New Sunday Meeting Time",
+      "description": "Beginning January 3, 2027, our ward will meet at 10:30 AM.",
+      "url": ""
     }
   ]
 }
